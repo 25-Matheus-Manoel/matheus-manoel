@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal da Geografia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Portal da Geografia</h1>
+        <p>Explore as maravilhas do nosso planeta</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#introducao">O que é?</a></li>
+            <li><a href="#continentes">Continentes</a></li>
+            <li><a href="#quiz">Quiz Interativo</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="introducao">
+            <h2>O que é a Geografia?</h2>
+            <p>A Geografia é a ciência que estuda o espaço geográfico, ou seja, o palco das relações humanas e da natureza. Ela nos ajuda a entender desde a formação de cadeias de montanhas e climas até a distribuição das populações e a economia global.</p>
+        </section>
+
+        <section id="continentes">
+            <h2>Os Continentes do Mundo</h2>
+            <div class="cards-container">
+                <div class="card">
+                    <h3>África</h3>
+                    <p>Berço da humanidade, possui uma imensa diversidade cultural, além do imponente Deserto do Saara.</p>
+                </div>
+                <div class="card">
+                    <h3>América</h3>
+                    <p>Dividida em Norte, Central e Sul, abriga maravilhas como a Floresta Amazônica e a Cordilheira dos Andes.</p>
+                </div>
+                <div class="card">
+                    <h3>Ásia</h3>
+                    <p>O maior e mais populoso continente, lar do Monte Everest e de uma rica história milenar.</p>
+                </div>
+                <div class="card">
+                    <h3>Europa</h3>
+                    <p>Conhecida por sua densa história, rica arquitetura e grande influência geopolítica mundial.</p>
+                </div>
+                <div class="card">
+                    <h3>Oceania</h3>
+                    <p>Formada por grandes massas de terra como a Austrália e milhares de ilhas paradisíacas no Pacífico.</p>
+                </div>
+                <div class="card">
+                    <h3>Antártida</h3>
+                    <p>O continente gelado e extremo, dedicado primordialmente à paz e à pesquisa científica.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="quiz">
+            <h2>Quiz Geográfico</h2>
+            <p>Teste seus conhecimentos sobre o mundo!</p>
+            <div id="quiz-container">
+                <p id="question-text">Qual é o maior país do mundo em extensão territorial?</p>
+                <div class="buttons-grid">
+                    <button class="answer-btn" onclick="checkAnswer('Rússia')">Rússia</button>
+                    <button class="answer-btn" onclick="checkAnswer('Canadá')">Canadá</button>
+                    <button class="answer-btn" onclick="checkAnswer('China')">China</button>
+                    <button class="answer-btn" onclick="checkAnswer('Brasil')">Brasil</button>
+                </div>
+                <p id="result-message"></p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Portal da Geografia. Feito para aprender e explorar.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
